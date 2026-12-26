@@ -1,0 +1,6 @@
+{
+  "name": "Kitchen Rush",
+  "description": "A vibrant pixel-cartoon food tower defense game where culinary towers, a customizable Chef Hero, and spicy abilities defend your kitchen's recipes from hungry monsters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
